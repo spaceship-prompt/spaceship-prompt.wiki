@@ -1,16 +1,35 @@
-## Screen Shots
+## Screenshots
 
-### Monokai
-![spaceship-zsh-monokai](https://cloud.githubusercontent.com/assets/3459374/21679596/a3f35d2a-d34d-11e6-8c46-852b83b60fce.png)
-
-### Solarized Dark
-![spaceship-zsh-solarized-dark](https://cloud.githubusercontent.com/assets/3459374/21679597/a3ff7ef2-d34d-11e6-915f-8bbf7488f855.png)
+Spaceship looks awesome with any popular color themes, no matter light or dark. Here are few examples:
 
 ### One Dark
-![spaceship-zsh-onedark](https://cloud.githubusercontent.com/assets/3459374/21679599/a4011a50-d34d-11e6-9848-d9a912bfbcb9.png)
+
+![one-dark](https://cloud.githubusercontent.com/assets/3459374/25772259/d530117c-326f-11e7-816d-890e9b93037d.png)
 
 ### Material
-![spaceship-zsh-material](https://cloud.githubusercontent.com/assets/3459374/21679594/a3d52562-d34d-11e6-9a0c-12b738dcce87.png)
+
+![material](https://cloud.githubusercontent.com/assets/3459374/25772261/d5574dfa-326f-11e7-92bb-1693ff63193d.png)
+
+### Solarized Dark
+
+![solarized-dark](https://cloud.githubusercontent.com/assets/3459374/25772262/d55942d6-326f-11e7-8efc-5ab084b68d0c.png)
+
+### Monokai
+
+![monokai](https://cloud.githubusercontent.com/assets/3459374/25772264/d55e484e-326f-11e7-98b0-3b597a8fe981.png)
 
 ### Oceanic Next
-![](https://cloud.githubusercontent.com/assets/3459374/21679598/a40101c8-d34d-11e6-9a48-012cca2ad2aa.png)
+
+![oceanic-next](https://cloud.githubusercontent.com/assets/3459374/25772263/d55e339a-326f-11e7-9664-7fa4030f48ab.png)
+
+### Drakula
+
+![drakula](https://cloud.githubusercontent.com/assets/3459374/25772260/d54b3c86-326f-11e7-872f-024cfcc84d2a.png)
+
+### Solarized Light
+
+![solarized-light](https://cloud.githubusercontent.com/assets/3459374/25772276/21add642-3270-11e7-9416-fc939c78f19f.png)
+
+### One Light
+
+![one-light](https://cloud.githubusercontent.com/assets/3459374/25772275/2192befc-3270-11e7-8364-f7d0aded780b.png)
