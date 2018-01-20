@@ -6,7 +6,7 @@ View how **spaceship** looks with popular color schemes in [Screenshots](https:/
 
 ### External sections
 
-Do you have a cool custom section for Spaceship? Share your custom section with other people on [External sections](https://github.com/denysdovhan/spaceship-zsh-theme/wiki/External_sections) page.
+Do you have a cool custom section for Spaceship? Share your custom section with other people on [External sections](https://github.com/denysdovhan/spaceship-zsh-theme/wiki/External-sections) page.
 
 ### Presets
 
