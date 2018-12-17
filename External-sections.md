@@ -29,3 +29,10 @@ spaceship_wip() {
   fi
 }
 ```
+
+# Usage
+
+Just add the new section function name (sans the `spaceship_` prefix) to `SPACESHIP_PROMPT_ORDER` or `SPACESHIP_RPROMPT_ORDER`. For instance, to add WIP: 
+```
+SPACESHIP_PROMPT_ORDER=(user host dir git wip node line_sep char)
+```
