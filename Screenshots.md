@@ -22,9 +22,9 @@ Spaceship looks awesome with any popular color themes, no matter light or dark. 
 
 ![oceanic-next](https://cloud.githubusercontent.com/assets/3459374/25772263/d55e339a-326f-11e7-9664-7fa4030f48ab.png)
 
-### Drakula
+### Dracula
 
-![drakula](https://cloud.githubusercontent.com/assets/3459374/25772260/d54b3c86-326f-11e7-872f-024cfcc84d2a.png)
+![dracula](https://cloud.githubusercontent.com/assets/3459374/25772260/d54b3c86-326f-11e7-872f-024cfcc84d2a.png)
 
 ### Solarized Light
 
