@@ -119,3 +119,43 @@ spaceship_git_last_commit() {
 ## Screenshot
 
 ![Section git last commit](https://user-images.githubusercontent.com/8386780/57747539-89643400-7708-11e9-832e-3c5eb78b0efb.png)
+
+# Current network namespace
+
+Displays the current network namespace id (https://man7.org/linux/man-pages/man8/ip-netns.8.html).
+
+```zsh
+# Display namespace in prompt
+SPACESHIP_NETNS_COLOR="${SPACESHIP_NETNS_COLOR="magenta"}"
+SPACESHIP_NETNS_PREFIX="${SPACESHIP_NETNS_PREFIX="("}"
+SPACESHIP_NETNS_SUFFIX="${SPACESHIP_NETNS_SUFFIX=")"}"
+SPACESHIP_NETNS_SYMBOL="${SPACESHIP_NETNS_SYMBOL="ns🛸"}"
+SPACESHIP_NETNS_SHOW="${SPACESHIP_NETNS_SHOW=true}"
+spaceship_netns_prompt() {
+  [[ $SPACESHIP_NETNS_SHOW == false ]] && return
+
+  spaceship::exists ip || return
+
+  netns=$(ip netns id 2> /dev/null)   
+  if [[ ! -z "$netns" ]]; then   
+    # Display netns section
+    spaceship::section \
+      "$SPACESHIP_NETNS_COLOR" \
+      "$SPACESHIP_NETNS_PREFIX" \
+      "$SPACESHIP_NETNS_SYMBOL${netns}" \
+      "$SPACESHIP_NETNS_SUFFIX"
+  fi
+}
+```
+
+## Usage
+
+Just add the new section function name (without the spaceship_ prefix) to SPACESHIP_PROMPT_ORDER or SPACESHIP_RPROMPT_ORDER. For example:
+
+```zsh
+SPACESHIP_PROMPT_ORDER=(user host dir git netns_prompt line_sep char)
+```
+
+## Screenshot
+
+![image](https://user-images.githubusercontent.com/16578570/167825380-27d54333-6a5e-480b-acde-263adf27d858.png)
