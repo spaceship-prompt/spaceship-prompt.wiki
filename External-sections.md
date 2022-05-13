@@ -153,7 +153,7 @@ spaceship_netns_prompt() {
 Just add the new section function name (without the spaceship_ prefix) to SPACESHIP_PROMPT_ORDER or SPACESHIP_RPROMPT_ORDER. For example:
 
 ```zsh
-SPACESHIP_PROMPT_ORDER=(user host dir git netns_prompt line_sep char)
+SPACESHIP_PROMPT_ORDER=(user host dir git node ruby golang php rust docker pyenv netns_prompt line_sep char)
 ```
 
 ## Screenshot
